@@ -1,24 +1,34 @@
-# Task Manager API
+# ✅ Task Manager API
 
-API REST para gerenciamento de tarefas com prioridades, status e atribuição por responsável. Ideal para times ágeis que precisam rastrear atividades e sprints.
+Gerenciador de tarefas com prioridades, status e datas de vencimento.
 
-## Tecnologias
-- Java 17 · Spring Boot 3.2 · Spring Data JPA · MySQL · Maven · Swagger/OpenAPI
+## 📋 Sobre o Projeto
 
-## Funcionalidades
-- CRUD completo de tarefas
-- Prioridades: LOW, MEDIUM, HIGH, CRITICAL
-- Status: TODO → IN_PROGRESS → IN_REVIEW → DONE
-- Filtros por status, prioridade e responsável
-- Validação de dados com Bean Validation
+API para organizar tarefas pessoais ou de equipe. Cada tarefa tem título, descrição, prioridade (BAIXA, MÉDIA, ALTA, URGENTE) e status (TODO, IN_PROGRESS, DONE). Suporta filtros por status e prioridade.
 
-## Como Executar
-```bash
-# Configure MySQL e rode:
-mvn spring-boot:run
-# Acesse: http://localhost:8084/swagger-ui.html
-```
+## ✨ Funcionalidades
 
-## Autor
-**Patryck Martins Langsdorff** — Java Back End Developer Junior
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue)](https://www.linkedin.com/in/patryck-martins-langsdorff)
+- ✅ Criar tarefas com título, descrição e prazo
+- ✅ Definir prioridade: LOW, MEDIUM, HIGH, URGENT
+- ✅ Atualizar status: TODO → IN_PROGRESS → DONE
+- ✅ Filtrar tarefas por status
+- ✅ Filtrar tarefas por prioridade
+- ✅ Listar tarefas vencidas
+- ✅ Excluir tarefas concluídas
+
+## 🔗 Endpoints
+
+| Método | Rota | Descrição |
+|--------|------|-----------|
+| GET | `/api/tasks` | Listar todas as tarefas |
+| GET | `/api/tasks/{id}` | Buscar tarefa |
+| GET | `/api/tasks?status=TODO` | Filtrar por status |
+| GET | `/api/tasks?priority=HIGH` | Filtrar por prioridade |
+| POST | `/api/tasks` | Criar tarefa |
+| PUT | `/api/tasks/{id}` | Atualizar tarefa |
+| PATCH | `/api/tasks/{id}/status` | Atualizar status |
+| DELETE | `/api/tasks/{id}` | Excluir tarefa |
+
+## 🛠️ Tecnologias
+
+- Java 17 · Spring Boot 3.2 · MySQL · Maven · Lombok
